@@ -1,0 +1,443 @@
+{
+  "labels": [
+    "Billing",
+    "Cleanliness",
+    "Other",
+    "Staff",
+    "Wait"
+  ],
+  "keywords": {
+    "accuracy": 0.64,
+    "macroF1": 0.6719298245614034,
+    "confusion": [
+      [
+        6,
+        0,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        5,
+        5,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        10,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        5,
+        5,
+        0
+      ],
+      [
+        0,
+        0,
+        4,
+        0,
+        6
+      ]
+    ]
+  },
+  "model": {
+    "accuracy": 0.8,
+    "macroF1": 0.8,
+    "confusion": [
+      [
+        8,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        2,
+        7,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        7,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        10,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        8
+      ]
+    ]
+  },
+  "cases": [
+    {
+      "text": "took nearly fifty minutes to get a menu",
+      "expected": "Wait",
+      "predicted": "Wait",
+      "score": 0.5946367229798906,
+      "route": "Wait"
+    },
+    {
+      "text": "had to wait outside forever",
+      "expected": "Wait",
+      "predicted": "Wait",
+      "score": 0.4814895806858687,
+      "route": "Wait"
+    },
+    {
+      "text": "breakfast turned up an hour late",
+      "expected": "Wait",
+      "predicted": "Wait",
+      "score": 0.617858626679111,
+      "route": "Wait"
+    },
+    {
+      "text": "the lunch queue went around the block",
+      "expected": "Wait",
+      "predicted": "Wait",
+      "score": 0.3458611800632927,
+      "route": "Check"
+    },
+    {
+      "text": "slowest service in town",
+      "expected": "Wait",
+      "predicted": "Wait",
+      "score": 0.4119350520610925,
+      "route": "Wait"
+    },
+    {
+      "text": "food only came after a very long delay",
+      "expected": "Wait",
+      "predicted": "Wait",
+      "score": 0.6499126155763523,
+      "route": "Wait"
+    },
+    {
+      "text": "we stood in line till sunset",
+      "expected": "Wait",
+      "predicted": "Wait",
+      "score": 0.36652133857430913,
+      "route": "Wait"
+    },
+    {
+      "text": "by the time we were seated the kids had fallen asleep",
+      "expected": "Wait",
+      "predicted": "Cleanliness",
+      "score": 0.33726712469173964,
+      "route": "Check"
+    },
+    {
+      "text": "waitng for ages at pickup",
+      "expected": "Wait",
+      "predicted": "Wait",
+      "score": 0.3924382472173401,
+      "route": "Wait"
+    },
+    {
+      "text": "still no drinks after 45 mins",
+      "expected": "Wait",
+      "predicted": "Other",
+      "score": 0.2226215814858226,
+      "route": "Check"
+    },
+    {
+      "text": "two charges for the same breakfast",
+      "expected": "Billing",
+      "predicted": "Wait",
+      "score": 0.33038138473005163,
+      "route": "Check"
+    },
+    {
+      "text": "i see a duplicate payment",
+      "expected": "Billing",
+      "predicted": "Billing",
+      "score": 0.5397182910369089,
+      "route": "Billing"
+    },
+    {
+      "text": "why is there a dessert on my bill",
+      "expected": "Billing",
+      "predicted": "Billing",
+      "score": 0.48039053164938117,
+      "route": "Billing"
+    },
+    {
+      "text": "refund has not reached my bank",
+      "expected": "Billing",
+      "predicted": "Billing",
+      "score": 0.3246696790872025,
+      "route": "Check"
+    },
+    {
+      "text": "card debited twice today",
+      "expected": "Billing",
+      "predicted": "Billing",
+      "score": 0.5074325869308254,
+      "route": "Billing"
+    },
+    {
+      "text": "they overcharged me by 200",
+      "expected": "Billing",
+      "predicted": "Billing",
+      "score": 0.5887260484051939,
+      "route": "Billing"
+    },
+    {
+      "text": "the receipt shows the wrong price",
+      "expected": "Billing",
+      "predicted": "Billing",
+      "score": 0.46428115423594585,
+      "route": "Billing"
+    },
+    {
+      "text": "incorrect change at the till",
+      "expected": "Billing",
+      "predicted": "Billing",
+      "score": 0.504451630493179,
+      "route": "Billing"
+    },
+    {
+      "text": "paid for three but only had two",
+      "expected": "Billing",
+      "predicted": "Other",
+      "score": 0.2790076725334789,
+      "route": "Check"
+    },
+    {
+      "text": "the invoice includes a mysterious fee",
+      "expected": "Billing",
+      "predicted": "Billing",
+      "score": 0.38709996614314657,
+      "route": "Billing"
+    },
+    {
+      "text": "hair floating in my soup",
+      "expected": "Cleanliness",
+      "predicted": "Other",
+      "score": 0.26576637775438733,
+      "route": "Check"
+    },
+    {
+      "text": "stains on all the spoons",
+      "expected": "Cleanliness",
+      "predicted": "Cleanliness",
+      "score": 0.3481578313480066,
+      "route": "Check"
+    },
+    {
+      "text": "sticky residue on the menu",
+      "expected": "Cleanliness",
+      "predicted": "Billing",
+      "score": 0.3497566337149006,
+      "route": "Check"
+    },
+    {
+      "text": "bathroom floor was filthy",
+      "expected": "Cleanliness",
+      "predicted": "Cleanliness",
+      "score": 0.5761052531260988,
+      "route": "Cleanliness"
+    },
+    {
+      "text": "dirty glass with lipstick marks",
+      "expected": "Cleanliness",
+      "predicted": "Cleanliness",
+      "score": 0.5305319981735626,
+      "route": "Cleanliness"
+    },
+    {
+      "text": "awful smell near the toilets",
+      "expected": "Cleanliness",
+      "predicted": "Cleanliness",
+      "score": 0.4890295546809615,
+      "route": "Cleanliness"
+    },
+    {
+      "text": "washrooms have no soap or towels",
+      "expected": "Cleanliness",
+      "predicted": "Cleanliness",
+      "score": 0.45641335015104095,
+      "route": "Cleanliness"
+    },
+    {
+      "text": "there are crumbs all over this table",
+      "expected": "Cleanliness",
+      "predicted": "Cleanliness",
+      "score": 0.5549148831788092,
+      "route": "Cleanliness"
+    },
+    {
+      "text": "a cockroach walked across the tray",
+      "expected": "Cleanliness",
+      "predicted": "Billing",
+      "score": 0.23365266498856258,
+      "route": "Check"
+    },
+    {
+      "text": "no one cleans the seats",
+      "expected": "Cleanliness",
+      "predicted": "Cleanliness",
+      "score": 0.31143765324029604,
+      "route": "Check"
+    },
+    {
+      "text": "manager yelled at our group",
+      "expected": "Staff",
+      "predicted": "Staff",
+      "score": 0.40287591031067965,
+      "route": "Staff"
+    },
+    {
+      "text": "the rude cashier ruined my morning",
+      "expected": "Staff",
+      "predicted": "Staff",
+      "score": 0.4009767823325673,
+      "route": "Staff"
+    },
+    {
+      "text": "host ignored my mother",
+      "expected": "Staff",
+      "predicted": "Staff",
+      "score": 0.4951562805343693,
+      "route": "Staff"
+    },
+    {
+      "text": "impolite and arrogant employees",
+      "expected": "Staff",
+      "predicted": "Staff",
+      "score": 0.5455308864772342,
+      "route": "Staff"
+    },
+    {
+      "text": "unfriendly waiter at dinner",
+      "expected": "Staff",
+      "predicted": "Staff",
+      "score": 0.5875586635508616,
+      "route": "Staff"
+    },
+    {
+      "text": "server refused to help with a high chair",
+      "expected": "Staff",
+      "predicted": "Staff",
+      "score": 0.5256596477907467,
+      "route": "Staff"
+    },
+    {
+      "text": "a staff member mocked my accent",
+      "expected": "Staff",
+      "predicted": "Staff",
+      "score": 0.5498019326196524,
+      "route": "Staff"
+    },
+    {
+      "text": "we were treated with disrespect",
+      "expected": "Staff",
+      "predicted": "Staff",
+      "score": 0.329834886079978,
+      "route": "Check"
+    },
+    {
+      "text": "receptionist had a terrible attitude",
+      "expected": "Staff",
+      "predicted": "Staff",
+      "score": 0.4537670135052777,
+      "route": "Staff"
+    },
+    {
+      "text": "he snapped at me when i asked a question",
+      "expected": "Staff",
+      "predicted": "Staff",
+      "score": 0.42660517409725174,
+      "route": "Staff"
+    },
+    {
+      "text": "tasteless noodles with no salt",
+      "expected": "Other",
+      "predicted": "Cleanliness",
+      "score": 0.2971985024010082,
+      "route": "Check"
+    },
+    {
+      "text": "the music hurts my ears",
+      "expected": "Other",
+      "predicted": "Other",
+      "score": 0.34802024679195637,
+      "route": "Check"
+    },
+    {
+      "text": "the portions keep shrinking",
+      "expected": "Other",
+      "predicted": "Other",
+      "score": 0.5569376439372615,
+      "route": "Other"
+    },
+    {
+      "text": "parking is a nightmare here",
+      "expected": "Other",
+      "predicted": "Other",
+      "score": 0.42551822910586495,
+      "route": "Other"
+    },
+    {
+      "text": "i ordered tea and got coffee",
+      "expected": "Other",
+      "predicted": "Other",
+      "score": 0.37537730973824124,
+      "route": "Other"
+    },
+    {
+      "text": "not worth visiting again",
+      "expected": "Other",
+      "predicted": "Other",
+      "score": 0.4157715505044675,
+      "route": "Other"
+    },
+    {
+      "text": "room was freezing",
+      "expected": "Other",
+      "predicted": "Cleanliness",
+      "score": 0.44415265412706145,
+      "route": "Cleanliness"
+    },
+    {
+      "text": "extremely pricey for a snack",
+      "expected": "Other",
+      "predicted": "Wait",
+      "score": 0.29963160376293935,
+      "route": "Check"
+    },
+    {
+      "text": "the toast arrived burnt",
+      "expected": "Other",
+      "predicted": "Other",
+      "score": 0.3399149777268406,
+      "route": "Check"
+    },
+    {
+      "text": "no vegetarian dishes available",
+      "expected": "Other",
+      "predicted": "Other",
+      "score": 0.43126254042259804,
+      "route": "Other"
+    }
+  ]
+}
