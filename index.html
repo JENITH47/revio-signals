@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Revio Signals · Branch review monitor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap row">
+  <div class="logo"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
+    <rect width="34" height="34" rx="9" fill="#b9edca"/>
+    <path d="M8 23V17M17 23V12M26 23V7" stroke="#103b37" stroke-width="4" stroke-linecap="round"/>
+  </svg>Revio Signals</div>
+  <span class="tag">Independent prototype &nbsp; / &nbsp; Synthetic data</span>
+</div></header>
+<main class="wrap">
+  <div class="row intro">
+    <div><div class="kicker">Weekly operations &nbsp; / &nbsp; Jaipur</div><h1>Branch review monitor</h1></div>
+    <label>Branch <select id="branch"><option>Malviya Nagar</option><option>Civil Lines</option></select></label>
+  </div>
+  <div class="grid">
+    <section class="panel">
+      <div class="row"><h2>Complaint trends</h2><span id="volume"></span></div>
+      <p>Share of all reviews tagged with each issue. Select a row to see the evidence.</p>
+      <div class="key"><span>7–13 Dec</span><span>14–20 Dec 2026</span></div>
+      <div id="chart"></div>
+      <div class="row range">
+        <label for="threshold">Minimum increase</label>
+        <input id="threshold" type="range" min="5" max="40" step="5" value="20">
+        <output id="amount" for="threshold"></output>
+      </div>
+      <small>pp = percentage points. Alerts also require 3 current mentions and 10 reviews per week.</small>
+    </section>
+    <aside class="panel dark" aria-live="polite">
+      <div id="status"></div><h2 id="headline"></h2>
+      <div id="change"></div><p id="explain"></p>
+      <div id="owner" class="kicker"></div><p id="action"></p>
+    </aside>
+    <section class="panel">
+      <div class="row"><h2 id="evidence"></h2>
+        <select aria-label="Evidence filter" id="filter">
+          <option value="topic">Selected issue</option>
+          <option value="Check">Needs a check</option>
+          <option value="all">All reviews</option>
+        </select>
+      </div>
+      <p>14–20 December · Scores indicate model preference and may be wrong.</p>
+      <div id="reviews"></div>
+    </section>
+    <section class="panel">
+      <div class="row"><h2>Try a review</h2><button id="reset" type="button">Reset demo</button></div>
+      <p>Add a fictional review to the current week. Changes stay in this tab until you reload.</p>
+      <form id="trial">
+        <label for="comment">Review text</label>
+        <textarea id="comment" rows="3" maxlength="600" required>The bank charged me twice</textarea>
+        <div class="row"><select id="stars" aria-label="Star rating">
+          <option value="1">1 star</option><option value="2">2 stars</option><option value="3">3 stars</option>
+          <option value="4">4 stars</option><option value="5">5 stars</option>
+        </select><button class="primary">Add review &nbsp; +</button></div>
+      </form>
+      <p id="message" role="status"></p>
+      <small>Try Civil Lines with the default review. Only 1–3 star reviews enter the classifier. No text leaves your browser.</small>
+    </section>
+  </div>
+  <footer>Independent assessment for Cynbit · Jenith &nbsp; / &nbsp; English model · No connection to Revio</footer>
+</main>
+<script src="model.js"></script>
+<script src="engine.js"></script>
+<script src="sample.js"></script>
+<script src="app.js"></script>
+</body></html>
